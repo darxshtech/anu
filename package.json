@@ -1,6 +1,7 @@
 {
   "name": "anu-ai",
   "version": "3.1.0",
+  "author": "Chaitanya Patil",
   "private": true,
   "scripts": {
     "dev": "next dev",

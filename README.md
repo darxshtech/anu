@@ -61,3 +61,9 @@ pnpm dev
 ```
 
 Your app template should now be running on [localhost:3000](http://localhost:3000).
+
+---
+
+<p align="center">
+  <strong>Designed and developed by Chaitanya Patil</strong>
+</p>
